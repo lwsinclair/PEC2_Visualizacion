@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_valida_missing",
+  "source_file": "Tratamiento.sas",
+  "source_blob_sha": "0faf0d92340df9b7c1514828c08dacde998a89ee",
+  "source_commit": "acadb04017c1d827f2d2e460b37276aa620848e4",
+  "tier": "real_data",
+  "notes": "Based on %valida_missing macro from Tratamiento.sas: counts missing values per field across the PAX dataset. The original used a %do loop over proc contents output (not supported in this form); reimplemented using PROC SQL UNION ALL for the 7 key fields. Sample CSV includes deliberate missing values in 6 of 7 fields to exercise the validation logic."
+}

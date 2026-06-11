@@ -1,0 +1,35 @@
+                                           Campos importantes del dataset PAX                                           
+
+  Obs               CON                 CONTP                           REG         DAT        AGTP                    STATUS   STAGE  LOC1ISO
+    1  Afghanistan       Government/territory  Europe and Eurasia            2019-07-08  Intra       Multiparty signed/agreed  Pre     AFG
+    2  Afghanistan       Government            Europe and Eurasia            2016-09-22  Intra       Multiparty signed/agreed  SubPar  AFG
+    3  Afghanistan       Government            Europe and Eurasia            2014-09-21  Intra       Multiparty signed/agreed  Imp     AFG
+    4  Afghanistan       Government            Europe and Eurasia            2012-07-08  InterIntra  Multiparty signed/agreed  Imp     AFG
+    5  Afghanistan       Government            Europe and Eurasia            2011-12-05  InterIntra  Multiparty signed/agreed  Pre     AFG
+    6  Afghanistan       Government            Europe and Eurasia            2011-11-02  InterIntra  Multiparty signed/agreed  Imp     AFG
+    7  Afghanistan       Government            Europe and Eurasia            2010-07-22  InterIntra  Multiparty signed/agreed  Imp     AFG
+    8  Afghanistan       Government            Europe and Eurasia            2010-06-06  Intra       Multiparty signed/agreed  Pre     AFG
+    9  Colombia          Government            Americas                      2016-11-24  Intra       Multiparty signed/agreed  Imp     COL
+   10  Colombia          Government            Americas                      2016-08-25  Intra       Unilateral                Ren     COL
+   11  Colombia          Government            Americas                      2012-08-26  Intra       Multiparty signed/agreed  Pre     COL
+   12  Colombia          Government            Americas                      2005-07-15  Intra       Multiparty signed/agreed  Imp     COL
+   13  Spain             Government            Europe and Eurasia            2006-03-22  Intra       Multiparty signed/agreed  Ren     ESP
+   14  Spain             Government            Europe and Eurasia            1998-09-18  Intra       Multiparty signed/agreed  Pre     ESP
+   15  Philippines       Government            Asia and Pacific              2014-03-27  Intra       Multiparty signed/agreed  Imp     PHL
+   16  Philippines       Government            Asia and Pacific              2012-10-15  Intra       Multiparty signed/agreed  Pre     PHL
+   17  Israel            Government            Middle East and North Africa  1993-09-13  InterIntra  Multiparty signed/agreed  Imp     ISR
+   18  Sudan             Government            Africa                        2011-07-09  Intra       Multiparty signed/agreed  Imp     SDN
+   19  Sudan             Government            Africa                        2005-01-09  Intra       Multiparty signed/agreed  Imp     SDN
+   20  Northern Ireland  Government            Europe and Eurasia            1998-04-10  Intra       Multiparty signed/agreed  Imp     GBR
+
+                                           Distribución por etapa del acuerdo                                           
+
+                                                   The FREQ Procedure
+
+Stage     Frequency    Percent
+-------------------------------
+Imp              11     55.00
+Pre               6     30.00
+Ren               2     10.00
+SubPar            1      5.00
+

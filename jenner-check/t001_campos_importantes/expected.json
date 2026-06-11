@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-06-11T22:20:00Z",
+  "_captured_run_id": "r_019eb8c4a8787a23872c82400abe31b2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Processing inline DATALINES (20 lines)",
+    "Wrote pax_all_agreements_data (20 rows, 8 columns)",
+    "Wrote work.campos_importantes (20 rows, 8 columns)",
+    "PROC PRINT completed: 20 observations printed, 8 variables",
+    "PROC FREQ statement used"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

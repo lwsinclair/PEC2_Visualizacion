@@ -1,0 +1,12 @@
+                                Validación de valores faltantes por campo — dataset PAX                                 
+
+  Obs    CAMPO  NUM_MISSING  TOTAL_REGISTROS
+    1  Con                0               17
+    2  Contp              1               17
+    3  Reg                1               17
+    4  Dat                2               17
+    5  Agtp               1               17
+    6  Stage              1               17
+    7  Loc1ISO            1               17
+
+

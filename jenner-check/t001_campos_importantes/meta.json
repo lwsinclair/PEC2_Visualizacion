@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_campos_importantes",
+  "source_file": "Tratamiento.sas",
+  "source_blob_sha": "0faf0d92340df9b7c1514828c08dacde998a89ee",
+  "source_commit": "acadb04017c1d827f2d2e460b37276aa620848e4",
+  "tier": "real_data",
+  "notes": "Final data step from Tratamiento.sas: keeps 8 key fields (Con, Contp, Reg, Dat, Agtp, Status, Stage, Loc1ISO) from the PAX peace agreements dataset. Added PROC FREQ on Stage. Sample data: 20 rows from real pax_all_agreements_data.xlsx covering Afghanistan, Colombia, Spain, Philippines, Israel, Sudan, Northern Ireland."
+}
